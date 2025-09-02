@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Skincare GlowUp - katalog, tips perawatan, multimedia, dan formulir pemesanan." />
+  <title>Skincare GlowUp</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; line-height:1.6; }
+    header, nav, footer { padding:1rem; background:#fce4ec; }
+    nav a { margin-right:1rem; }
+    main { padding:1rem; }
+    table { border-collapse: collapse; width: 100%; margin:1rem 0; }
+    th, td { border: 1px solid #ccc; padding:.5rem; text-align: left; }
+    caption { font-weight:bold; margin-bottom:.5rem; }
+    figure { max-width:300px; margin:1rem 0; }
+    figure img { width:100%; border-radius:8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><mark>Skincare GlowUp</mark></h1>
+    <p><em>“Cantik dimulai dari kulit sehat.”</em></p>
+    <p>Tanggal akses: <time datetime="2025-09-02">2 September 2025</time></p>
+  </header>
+
+  <nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#produk">Produk</a>
+    <a href="#tabel">Tabel</a>
+    <a href="#formulir">Formulir</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#media">Multimedia</a>
+    <a href="#kontak">Kontak</a>
+    <a href="tentang.html">Halaman Kedua</a>
+  </nav>
+
+  <main>
+    <!-- Tentang -->
+    <section id="tentang">
+      <h2>Tentang Skincare GlowUp</h2>
+      <p>
+        <strong>GlowUp</strong> adalah toko skincare yang menghadirkan produk <abbr title="Natural Ingredients">alami</abbr> 
+        dengan formula CO<sub>2</sub> extract & Vitamin C x<sup>2</sup>. 
+      </p>
+      <blockquote>“Kulit sehat adalah investasi jangka panjang.”</blockquote>
+      <p>Referensi: <a href="https://id.wikipedia.org/wiki/Perawatan_kulit" target="_blank">Perawatan Kulit</a></p>
+      <hr />
+    </section>
+
+    <!-- Produk List -->
+    <section id="produk">
+      <h2>Produk Favorit</h2>
+      <ul>
+        <li>Moisturizer</li>
+        <li>Sunscreen</li>
+        <li>Serum Vitamin C</li>
+      </ul>
+      <ol>
+        <li>Bersihkan wajah</li>
+        <li>Gunakan toner</li>
+        <li>Aplikasikan serum & moisturizer</li>
+      </ol>
+      <dl>
+        <dt>SPF</dt>
+        <dd>Sun Protection Factor, perlindungan dari sinar UV.</dd>
+      </dl>
+      <hr />
+    </section>
+
+    <!-- Tabel -->
+    <section id="tabel">
+      <h2>Daftar Produk</h2>
+      <table>
+        <caption>Katalog Skincare</caption>
+        <thead>
+          <tr>
+            <th>Nama Produk</th>
+            <th>Kategori</th>
+            <th>Harga</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>GlowUp Sunscreen</td>
+            <td>Perlindungan</td>
+            <td>Rp 95.000</td>
+          </tr>
+          <tr>
+            <td>Hydrating Moisturizer</td>
+            <td>Perawatan</td>
+            <td>Rp 120.000</td>
+          </tr>
+          <tr>
+            <td>Vitamin C Serum</td>
+            <td>Pencerah</td>
+            <td>Rp 150.000</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="3">Total 3 produk</td></tr>
+        </tfoot>
+      </table>
+      <hr />
+    </section>
+
+    <!-- Form -->
+    <section id="formulir">
+      <h2>Form Pemesanan</h2>
+      <form>
+        <label>Nama: <input type="text" name="nama" required></label><br><br>
+        <label>Email: <input type="email" name="email" required></label><br><br>
+        <label>Pilih Produk:
+          <select name="produk">
+            <option>GlowUp Sunscreen</option>
+            <option>Hydrating Moisturizer</option>
+            <option>Vitamin C Serum</option>
+          </select>
+        </label><br><br>
+        <fieldset>
+          <legend>Metode Pembayaran</legend>
+          <label><input type="radio" name="bayar" value="transfer"> Transfer</label>
+          <label><input type="radio" name="bayar" value="cod"> COD</label>
+        </fieldset><br>
+        <label>Tambahan:
+          <input type="checkbox" name="gift" value="gift"> Bungkus Kado
+        </label><br><br>
+        <label>Alamat:<br>
+          <textarea name="alamat"></textarea>
+        </label><br><br>
+        <label>Upload Bukti Pembayaran:
+          <input type="file" name="bukti">
+        </label><br><br>
+        <button type="submit">Kirim</button>
+        <button type="reset">Reset</button>
+      </form>
+      <hr />
+    </section>
+
+    <!-- Gambar -->
+    <section id="galeri">
+      <h2>Galeri Produk</h2>
+      <figure>
+        <img src="asesment/Image.jpeg" alt="Produk skincare GlowUp" />
+        <figcaption>Paket Lengkap Skincare GlowUp</figcaption>
+      </figure>
+      <hr />
+    </section>
+
+    <!-- 13. Video -->
+<h2 id="video" class="fade-in">Video</h2>
+<iframe width="400" height="225" class="custom-iframe fade-in"
+    src="https://www.youtube.com/embed/JPUbSvsxjsY"
+    title="skincare"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+<div class="video-container"></div>
+  <!-- 14. Audio -->
+  <h2 id="audio" class="fade-in">Audio</h2>
+  <audio controls class="fade-in">
+    <source src="https://archive.org/download/demonslayerkimetsunoyaibakamadotanjirounoutamp3.pm/Demon_Slayer_Kimetsu_no_Yaiba_-_Kamado_Tanjirou_no_Uta_(mp3.pm).mp3" type="audio/mpeg">
+
+  </audio>
+
+    <!-- Kode -->
+    <section>
+      <h2>Snippet Kode</h2>
+      <pre><code>&lt;h1&gt;Stay Glowing!&lt;/h1&gt;</code></pre>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak">
+      <h2>Kontak</h2>
+      <address>
+        Skincare GlowUp<br>
+        Jl. Mawar Cantik No. 5<br>
+        Email: syafadella26@gmail.com
+      </address>
+      <p>Kembali ke <a href="#top">atas</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <time datetime="2025">2025</time> Skincare GlowUp</p>
+  </footer>
+</body>
+</html>
